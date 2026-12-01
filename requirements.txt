@@ -22,7 +22,7 @@ openpyxl==3.1.1
 outcome==1.2.0
 pyasn1==0.4.8
 pycparser==2.21
-pymongo==3.11.0
+pymongo==4.18.3
 PyMySQL==1.0.2
 PySocks==1.7.1
 pytz==2022.7.1
