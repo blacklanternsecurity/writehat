@@ -20,7 +20,7 @@ Markdown==3.4.1
 mongo-tools==0.0.2
 openpyxl==3.1.1
 outcome==1.2.0
-pyasn1==0.4.8
+pyasn1==0.6.5
 pycparser==2.21
 pymongo==3.11.0
 PyMySQL==1.0.2
