@@ -13,7 +13,7 @@ docopt==0.6.2
 et-xmlfile==1.1.0
 exceptiongroup==1.1.0
 h11==0.14.0
-idna==3.4
+idna==3.15
 importlib-metadata==6.0.0
 ldap3==2.9.1
 Markdown==3.4.1
