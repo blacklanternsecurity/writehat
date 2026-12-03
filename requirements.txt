@@ -5,7 +5,7 @@ bleach==6.0.0
 blessings==1.7
 certifi==2022.12.7
 cffi==1.15.1
-cryptography==39.0.2
+cryptography==50.0.0
 Django==3.1.14
 django-currentuser==0.5.3
 django-python3-ldap==0.11.4
