@@ -34,7 +34,7 @@ sqlparse==0.4.3
 toml==0.10.2
 trio==0.22.0
 trio-websocket==0.9.2
-urllib3==1.26.14
+urllib3==2.8.0
 uWSGI==2.0.21
 webencodings==0.5.1
 wsproto==1.2.0
